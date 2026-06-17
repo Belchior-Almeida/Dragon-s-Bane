@@ -1,0 +1,36 @@
+{
+  "inimigos": [
+    {
+      "id": "goblin", "nome": "Goblin",
+      "hp": 30, "hp_max": 30, "ataque": 8, "defesa": 4, "velocidade": 12,
+      "experiencia": 15, "ouro": 5,
+      "habilidades": ["Mordida", "Fugir"],
+      "eh_boss": false,
+      "sprite_pasta": "assets/images/sprites/enemies/goblin/"
+    },
+    {
+      "id": "skeleton", "nome": "Esqueleto",
+      "hp": 45, "hp_max": 45, "ataque": 12, "defesa": 6, "velocidade": 8,
+      "experiencia": 25, "ouro": 8,
+      "habilidades": ["Golpe Osseo", "Lancar Osso"],
+      "eh_boss": false,
+      "sprite_pasta": "assets/images/sprites/enemies/skeleton/"
+    },
+    {
+      "id": "golem", "nome": "Golem de Pedra",
+      "hp": 80, "hp_max": 80, "ataque": 18, "defesa": 15, "velocidade": 4,
+      "experiencia": 60, "ouro": 20,
+      "habilidades": ["Soco de Pedra", "Defesa de Rocha"],
+      "eh_boss": false,
+      "sprite_pasta": "assets/images/sprites/enemies/golem/"
+    },
+    {
+      "id": "dragon", "nome": "Dragao Anciao",
+      "hp": 300, "hp_max": 300, "ataque": 35, "defesa": 25, "velocidade": 10,
+      "experiencia": 500, "ouro": 200,
+      "habilidades": ["Sopro de Fogo", "Garras Afiadas", "Rugido do Terror"],
+      "eh_boss": true,
+      "sprite_pasta": "assets/images/sprites/enemies/dragon/"
+    }
+  ]
+}

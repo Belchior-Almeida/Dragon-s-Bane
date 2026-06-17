@@ -1,0 +1,22 @@
+{
+  "classes": [
+    {
+      "id": "warrior", "nome": "Guerreiro",
+      "hp": 120, "mana": 40, "ataque": 15, "defesa": 12, "velocidade": 8,
+      "habilidades": ["Golpe Poderoso", "Defender"],
+      "sprite_pasta": "assets/images/sprites/player/warrior/"
+    },
+    {
+      "id": "mage", "nome": "Mago",
+      "hp": 70, "mana": 120, "ataque": 18, "defesa": 6, "velocidade": 9,
+      "habilidades": ["Bola de Fogo", "Escudo Arcano"],
+      "sprite_pasta": "assets/images/sprites/player/mage/"
+    },
+    {
+      "id": "archer", "nome": "Arqueiro",
+      "hp": 90, "mana": 60, "ataque": 14, "defesa": 8, "velocidade": 14,
+      "habilidades": ["Flecha Dupla", "Evasão"],
+      "sprite_pasta": "assets/images/sprites/player/archer/"
+    }
+  ]
+}

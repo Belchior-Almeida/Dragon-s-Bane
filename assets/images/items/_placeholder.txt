@@ -1,0 +1,1 @@
+Coloque os arquivos PNG aqui (32x32 pixels por sprite).

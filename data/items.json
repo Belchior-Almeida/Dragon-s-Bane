@@ -1,0 +1,39 @@
+{
+  "itens": [
+    {
+      "id": "sword_rusty", "nome": "Espada Enferrujada", "tipo": "arma",
+      "bonus_ataque": 5, "bonus_defesa": 0, "preco": 50,
+      "descricao": "Uma espada velha com ferrugem, mas ainda funcional."
+    },
+    {
+      "id": "bow_simple", "nome": "Arco Simples", "tipo": "arma",
+      "bonus_ataque": 4, "bonus_defesa": 0, "preco": 45,
+      "descricao": "Um arco de madeira basico para iniciantes."
+    },
+    {
+      "id": "armor_leather", "nome": "Armadura de Couro", "tipo": "armadura",
+      "bonus_ataque": 0, "bonus_defesa": 4, "preco": 60,
+      "descricao": "Protecao leve feita de couro curtido."
+    },
+    {
+      "id": "armor_chainmail", "nome": "Cota de Malha", "tipo": "armadura",
+      "bonus_ataque": 0, "bonus_defesa": 8, "preco": 120,
+      "descricao": "Armadura de aneis metalicos, equilibra protecao e mobilidade."
+    },
+    {
+      "id": "amulet_stone", "nome": "Amuleto de Pedra", "tipo": "amuleto",
+      "bonus_ataque": 2, "bonus_defesa": 2, "preco": 80,
+      "descricao": "Um amuleto entalhado em pedra antiga que emana poder."
+    },
+    {
+      "id": "potion_hp", "nome": "Pocao de Vida", "tipo": "consumivel",
+      "efeito": "curar_hp", "valor": 30, "preco": 25,
+      "descricao": "Restaura 30 pontos de vida ao ser consumida."
+    },
+    {
+      "id": "potion_mana", "nome": "Pocao de Mana", "tipo": "consumivel",
+      "efeito": "curar_mana", "valor": 30, "preco": 25,
+      "descricao": "Restaura 30 pontos de mana ao ser consumida."
+    }
+  ]
+}
